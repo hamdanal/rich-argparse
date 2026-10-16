@@ -8,6 +8,11 @@
 - [PR-191](https://github.com/hamdanal/rich-argparse/pull/191)
   Drop support for Python 3.10 (EOL since 1/10/2026)
 
+### Fixes
+- [PR-188](https://github.com/hamdanal/rich-argparse/pull/188)
+  Fix the alignment of argument help when option names or metavars contain wide characters or
+  combining marks, by measuring terminal display widths instead of character counts.
+
 ## 1.8.0 - 2026-05-01
 
 ### Features
