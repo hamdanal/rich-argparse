@@ -279,7 +279,8 @@ class RichHelpFormatter(argparse.HelpFormatter):
             prog_end = prog_start + len(sub)
             formatted_usage += sub
             last = end
-            yield r.Span(prog_start, prog_end, "argparse.prog")
+            if m.group("mapping") == "prog":  # not "%%"
+                yield r.Span(prog_start, prog_end, "argparse.prog")
 
     def _rich_usage_spans(
         self, text: str, start: int, actions: Iterable[Action]
