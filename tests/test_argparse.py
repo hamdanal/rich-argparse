@@ -332,6 +332,18 @@ def test_generated_usage():
             True,
             id="prog_prog",
         ),
+        pytest.param(
+            "%(prog)s 100%% [opts]",
+            "\x1b[38;5;244mPROG\x1b[0m 100% [opts]",
+            None,
+            id="escaped_percent",
+        ),
+        pytest.param(
+            "%(prog)s 100%% [bold]opts[/]",
+            "\x1b[38;5;244mPROG\x1b[0m 100% \x1b[1mopts\x1b[0m",
+            True,
+            id="escaped_percent_markup",
+        ),
     ),
 )
 @pytest.mark.usefixtures("force_color")

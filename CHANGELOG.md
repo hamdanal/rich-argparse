@@ -8,6 +8,10 @@
 - [PR-191](https://github.com/hamdanal/rich-argparse/pull/191)
   Drop support for Python 3.10 (EOL since 1/10/2026)
 
+### Fixes
+- [PR-192](https://github.com/hamdanal/rich-argparse/pull/192)
+  Do not color the `%` of an escaped `%%` in a user-provided usage as the program name
+
 ## 1.8.0 - 2026-05-01
 
 ### Features
